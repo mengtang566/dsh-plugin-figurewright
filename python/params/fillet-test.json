@@ -1,0 +1,53 @@
+{
+ "schemaVersion": "1.0",
+ "name": "fillet-test",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "验证 fillet 图元：一块带孔的板，phase 2 对全部棱边倒 R3。3D 圆角对相切边敏感，失败时会保留原形并给出原因。",
+ "primitives": [
+  {
+   "type": "prism",
+   "name": "plate",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    -40,
+    40
+   ],
+   "y": [
+    -25,
+    25
+   ],
+   "z": [
+    0,
+    8
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "hole",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "z",
+   "x": 0,
+   "y": 0,
+   "z": [
+    -1,
+    9
+   ],
+   "diameter": 20
+  },
+  {
+   "type": "fillet",
+   "name": "round_all",
+   "phase": 2,
+   "radius": 3.0
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "volumeMm3": 28197.8,
+  "volumeRelativeTolerance": 0.0001,
+  "faces": 29
+ }
+}

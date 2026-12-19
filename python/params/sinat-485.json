@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "name": "sinat-485",
+  "units": "mm",
+  "merge": "fuse",
+  "note": "SINAT-485 姿态传感器（WITMOTION）。尺寸来源：第3页产品尺寸图 + 第2页规格表 + 第1页产品照。结构按图纸/照片还原为两级：底板法兰 38x47x6（四角安装耳，孔距 30x40 Ø3.4）+ 收窄上盖 30x39x19（顶面面板凹槽 26x34 深1.5）+ 侧面 Ø10 出线孔与 Ø14 金属接头（凸出8）。总高 25（不含接头），与图纸厚度标注一致；规格表 33 按含接头估算。上盖四角圆角图纸未标，暂未做。",
+  "primitives": [
+    { "type": "box", "name": "base", "kind": "hard",
+      "x": [-19, 19], "y": [-23.5, 23.5], "z": [-12.5, -6.5] },
+
+    { "type": "box", "name": "cap", "kind": "hard",
+      "x": [-15, 15], "y": [-19.5, 19.5], "z": [-6.5, 12.5] },
+
+    { "type": "box", "name": "panel_pocket", "kind": "feature", "operation": "cut",
+      "x": [-13, 13], "y": [-17, 17], "z": [11.0, 13.0] },
+
+    { "type": "cylinder", "name": "mount_1", "kind": "hole", "operation": "cut",
+      "axis": "z", "x": -15, "y": 20, "z": [-13.5, -6.0], "diameter": 3.4 },
+    { "type": "cylinder", "name": "mount_2", "kind": "hole", "operation": "cut",
+      "axis": "z", "x": 15, "y": 20, "z": [-13.5, -6.0], "diameter": 3.4 },
+    { "type": "cylinder", "name": "mount_3", "kind": "hole", "operation": "cut",
+      "axis": "z", "x": -15, "y": -20, "z": [-13.5, -6.0], "diameter": 3.4 },
+    { "type": "cylinder", "name": "mount_4", "kind": "hole", "operation": "cut",
+      "axis": "z", "x": 15, "y": -20, "z": [-13.5, -6.0], "diameter": 3.4 },
+
+    { "type": "cylinder", "name": "cable_hole", "kind": "hole", "operation": "cut",
+      "axis": "y", "x": 0, "y": 0, "z": [18.5, 20.5], "diameter": 10.0 },
+
+    { "type": "cylinder", "name": "connector", "kind": "hard", "operation": "add",
+      "axis": "y", "x": 0, "y": 0, "z": [18.5, 27.5], "diameter": 14.0 }
+  ],
+  "expect": {
+    "boundsMm": { "min": [-19, -23.5, -12.5], "max": [19, 27.5, 12.5] },
+    "solidCount": 1,
+    "lengthToleranceMm": 0.005
+  }
+}

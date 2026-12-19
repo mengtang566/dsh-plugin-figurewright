@@ -1,0 +1,179 @@
+{
+ "schemaVersion": "1.0",
+ "name": "dc10-v2",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "DC10600DN101 10.1寸屏纯 spec 版。phase 分工：0=主体，1=前框/视窗/PCB凹槽，2=背面接线座，3=安装孔。",
+ "primitives": [
+  {
+   "type": "prism",
+   "name": "shell",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    -74.15,
+    74.15
+   ],
+   "y": [
+    -128.8,
+    128.8
+   ],
+   "z": [
+    0,
+    17.1
+   ],
+   "radius": 5.0
+  },
+  {
+   "type": "box",
+   "name": "bezel",
+   "kind": "feature",
+   "phase": 1,
+   "operation": "cut",
+   "x": [
+    -72.0,
+    72.0
+   ],
+   "y": [
+    -123.8,
+    123.8
+   ],
+   "z": [
+    15.1,
+    18.0
+   ]
+  },
+  {
+   "type": "box",
+   "name": "window",
+   "allowNoOp": true,
+   "kind": "feature",
+   "phase": 1,
+   "operation": "cut",
+   "x": [
+    -62.65,
+    62.65
+   ],
+   "y": [
+    -111.35,
+    111.35
+   ],
+   "z": [
+    15.9,
+    18.0
+   ]
+  },
+  {
+   "type": "box",
+   "name": "pcb_pocket",
+   "kind": "feature",
+   "phase": 1,
+   "operation": "cut",
+   "x": [
+    -62.85,
+    60.25
+   ],
+   "y": [
+    -123.2,
+    123.7
+   ],
+   "z": [
+    -1.0,
+    1.6
+   ]
+  },
+  {
+   "type": "box",
+   "name": "connector",
+   "kind": "feature",
+   "phase": 2,
+   "x": [
+    -20.95,
+    20.95
+   ],
+   "y": [
+    -86.1,
+    -13.4
+   ],
+   "z": [
+    -4.0,
+    2.5
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_pp",
+   "phase": 3,
+   "operation": "cut",
+   "axis": "z",
+   "x": 68.15,
+   "y": 122.8,
+   "z": [
+    -1,
+    18
+   ],
+   "diameter": 3.2
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_pn",
+   "phase": 3,
+   "operation": "cut",
+   "axis": "z",
+   "x": 68.15,
+   "y": -122.8,
+   "z": [
+    -1,
+    18
+   ],
+   "diameter": 3.2
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_np",
+   "phase": 3,
+   "operation": "cut",
+   "axis": "z",
+   "x": -68.15,
+   "y": 122.8,
+   "z": [
+    -1,
+    18
+   ],
+   "diameter": 3.2
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_nn",
+   "phase": 3,
+   "operation": "cut",
+   "axis": "z",
+   "x": -68.15,
+   "y": -122.8,
+   "z": [
+    -1,
+    18
+   ],
+   "diameter": 3.2
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "boundsMm": {
+   "min": [
+    -74.15,
+    -128.8,
+    -4.0
+   ],
+   "max": [
+    74.15,
+    128.8,
+    17.1
+   ]
+  },
+  "lengthToleranceMm": 0.02,
+  "volumeMm3": 549514.6,
+  "volumeRelativeTolerance": 0.0001,
+  "faces": 33
+ }
+}

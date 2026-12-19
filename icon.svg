@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CAD drawing to model">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#2b5fd9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0f172a"/>
+  <!-- 图纸：左上角折角矩形 -->
+  <path d="M14 20 h14 l6 6 v20 h-20 z" fill="none" stroke="#93b4ff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M28 20 v6 h6" fill="none" stroke="#93b4ff" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 尺寸线 -->
+  <path d="M17 40 h10" stroke="#5b8def" stroke-width="1.4" stroke-dasharray="2 2"/>
+  <!-- 立体：右侧等轴方块 -->
+  <g stroke="url(#g)" stroke-width="2.2" fill="none" stroke-linejoin="round">
+    <path d="M34 42 l10 -5 l10 5 l-10 5 z"/>
+    <path d="M34 42 v9 l10 5 v-9"/>
+    <path d="M54 42 v9 l-10 5"/>
+  </g>
+  <circle cx="44" cy="42" r="1.6" fill="#4f8cff"/>
+</svg>

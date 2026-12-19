@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-figurewright",
+  "version": "0.4.0",
+  "type": "module",
+  "description": "图匠 Figurewright —— 会积累建模经验的图纸三维重建助手：生成可编辑、可校验的 STEP，量化参照模型外形偏差，并把工程师纠正和实测改进沉淀为可检索、可复用的建模规则。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mengtang566/dsh-plugin-figurewright.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "env.js",
+    "evolve.js",
+    "data-root.js",
+    "cordis.patch.yml",
+    "presets",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "python"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/figurewright.patch.yml"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

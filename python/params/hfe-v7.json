@@ -1,0 +1,277 @@
+{
+ "schemaVersion": "1.0",
+ "name": "hfe-v7",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "HFE88P-600 v5 的纯 spec 复现：底座 prism + 主体 prism + 4 孔 + 孔周凸台 + 顶部挡板 + 接线座。缺线圈凹盘环槽（prism/box/cylinder 表达不了环形凹槽，需 torus 或 ring cut）。",
+ "primitives": [
+  {
+   "type": "prism",
+   "name": "base",
+   "kind": "hard",
+   "x": [
+    -52,
+    52
+   ],
+   "y": [
+    -38,
+    38
+   ],
+   "z": [
+    0,
+    51.1
+   ],
+   "radius": 4.0
+  },
+  {
+   "type": "prism",
+   "name": "body",
+   "kind": "hard",
+   "x": [
+    -36,
+    36
+   ],
+   "y": [
+    -25,
+    25
+   ],
+   "z": [
+    50.0,
+    87.95
+   ],
+   "radius": 8.75
+  },
+  {
+   "type": "box",
+   "name": "baffle",
+   "kind": "feature",
+   "x": [
+    -1.0,
+    1.0
+   ],
+   "y": [
+    -22,
+    22
+   ],
+   "z": [
+    86.0,
+    105.05
+   ]
+  },
+  {
+   "type": "box",
+   "name": "connector",
+   "kind": "feature",
+   "x": [
+    -11.5,
+    11.5
+   ],
+   "y": [
+    -38,
+    -25
+   ],
+   "z": [
+    51.0,
+    69.0
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_pos_y_pos",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": 31.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_pos_y_neg",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": -25.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_neg_y_pos",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": 31.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_neg_y_neg",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": -25.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_pp",
+   "operation": "add",
+   "axis": "z",
+   "x": 45.5,
+   "y": 31.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_pn",
+   "operation": "add",
+   "axis": "z",
+   "x": 45.5,
+   "y": -25.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_np",
+   "operation": "add",
+   "axis": "z",
+   "x": -45.5,
+   "y": 31.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_nn",
+   "operation": "add",
+   "axis": "z",
+   "x": -45.5,
+   "y": -25.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_pp",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": 31.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_pn",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": -25.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_np",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": 31.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_nn",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": -25.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "m8_left",
+   "operation": "cut",
+   "axis": "z",
+   "x": -22.5,
+   "y": 0,
+   "z": [
+    83.0,
+    88.0
+   ],
+   "diameter": 6.8
+  },
+  {
+   "type": "cylinder",
+   "name": "m8_right",
+   "operation": "cut",
+   "axis": "z",
+   "x": 22.5,
+   "y": 0,
+   "z": [
+    83.0,
+    88.0
+   ],
+   "diameter": 6.8
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "boundsMm": {
+   "min": [
+    -52,
+    -38,
+    0
+   ],
+   "max": [
+    52,
+    38,
+    105.05
+   ]
+  },
+  "lengthToleranceMm": 0.02
+ }
+}

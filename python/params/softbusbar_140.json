@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "name": "softbusbar_140x50x6",
+  "units": "mm",
+  "note": "MST 软连接铜排直排：两端硬铜排各 35，中间 12 层铜箔叠压 70，层间 0.11 示意间隙",
+  "primitives": [
+    { "type": "box", "name": "hard_left", "kind": "hard",
+      "x": [-70, -35], "y": [-25, 25], "z": [-3, 3] },
+    { "type": "box", "name": "hard_right", "kind": "hard",
+      "x": [35, 70], "y": [-25, 25], "z": [-3, 3] },
+    { "type": "stack", "name": "foil", "kind": "foil",
+      "x": [-35, 35], "y": [-25, 25], "z": [-3, 3],
+      "layers": 12, "gap": 0.11,
+      "inset": [0, 0.25, 0.55, 0.15, 0.7, 0.35, 0.05, 0.45, 0.6, 0.2, 0.8, 0.3] }
+  ],
+  "expect": {
+    "boundsMm": { "min": [-70, -25, -3], "max": [70, 25, 3] },
+    "volumeMm3": 37589.367,
+    "solidCount": 14,
+    "lengthToleranceMm": 0.005,
+    "volumeRelativeTolerance": 1e-6
+  },
+  "segments": [
+    { "label": "35", "from": -70, "to": -35, "axis": "x" },
+    { "label": "70", "from": -35, "to": 35, "axis": "x" },
+    { "label": "35", "from": 35, "to": 70, "axis": "x" }
+  ]
+}

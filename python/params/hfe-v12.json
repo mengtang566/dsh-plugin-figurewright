@@ -1,0 +1,371 @@
+{
+ "schemaVersion": "1.0",
+ "name": "hfe-v12",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "HFE88P-600 v12（当前最优）：v11 基础上加两侧翼板（x 40..52, y -22..22, z 40..88）。实测 coverage 57.50%（v5 是 48.33%），p50 0.375（v5 是 0.864），mean 2.450。关键：翼板用简单 box 就够了，不需要 v10 那种贯通竖板。",
+ "primitives": [
+  {
+   "type": "prism",
+   "name": "base",
+   "kind": "hard",
+   "x": [
+    -52,
+    52
+   ],
+   "y": [
+    -38,
+    38
+   ],
+   "z": [
+    0,
+    51.1
+   ],
+   "radius": 4.0
+  },
+  {
+   "type": "prism",
+   "name": "body",
+   "kind": "hard",
+   "x": [
+    -40.0,
+    40.0
+   ],
+   "y": [
+    -25,
+    25
+   ],
+   "z": [
+    50.0,
+    87.95
+   ],
+   "radius": 8.75
+  },
+  {
+   "type": "box",
+   "name": "baffle",
+   "kind": "feature",
+   "x": [
+    -1.0,
+    1.0
+   ],
+   "y": [
+    -22,
+    22
+   ],
+   "z": [
+    86.0,
+    105.05
+   ]
+  },
+  {
+   "type": "box",
+   "name": "connector",
+   "kind": "feature",
+   "x": [
+    -11.5,
+    11.5
+   ],
+   "y": [
+    -38,
+    -25
+   ],
+   "z": [
+    51.0,
+    60.0
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_pos_y_pos",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": 31.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_pos_y_neg",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": -25.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_neg_y_pos",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": 31.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_x_neg_y_neg",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": -25.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_pp",
+   "operation": "add",
+   "axis": "z",
+   "x": 45.5,
+   "y": 31.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_pn",
+   "operation": "add",
+   "axis": "z",
+   "x": 45.5,
+   "y": -25.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_np",
+   "operation": "add",
+   "axis": "z",
+   "x": -45.5,
+   "y": 31.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "boss_nn",
+   "operation": "add",
+   "axis": "z",
+   "x": -45.5,
+   "y": -25.5,
+   "z": [
+    50.6,
+    52.9
+   ],
+   "diameter": 12.7
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_pp",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": 31.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_pn",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": -25.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_np",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": 31.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "ring_nn",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": -25.5,
+   "z": [
+    49.0,
+    51.2
+   ],
+   "diameter": 17.6
+  },
+  {
+   "type": "cylinder",
+   "name": "m8_left",
+   "operation": "cut",
+   "axis": "z",
+   "x": -22.5,
+   "y": 0,
+   "z": [
+    88.0,
+    90.5
+   ],
+   "diameter": 6.8,
+   "phase": 4
+  },
+  {
+   "type": "cylinder",
+   "name": "m8_right",
+   "operation": "cut",
+   "axis": "z",
+   "x": 22.5,
+   "y": 0,
+   "z": [
+    88.0,
+    90.5
+   ],
+   "diameter": 6.8,
+   "phase": 4
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_ring_L",
+   "phase": 2,
+   "operation": "cut",
+   "axis": "z",
+   "x": -22.5,
+   "y": 0.0,
+   "z": [
+    85.95,
+    88.45
+   ],
+   "diameter": 28.1
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_hub_L",
+   "phase": 3,
+   "operation": "add",
+   "axis": "z",
+   "x": -22.5,
+   "y": 0.0,
+   "z": [
+    85.95,
+    89.45
+   ],
+   "diameter": 23.5
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_ring_R",
+   "phase": 2,
+   "operation": "cut",
+   "axis": "z",
+   "x": 22.5,
+   "y": 0.0,
+   "z": [
+    85.95,
+    88.45
+   ],
+   "diameter": 28.1
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_hub_R",
+   "phase": 3,
+   "operation": "add",
+   "axis": "z",
+   "x": 22.5,
+   "y": 0.0,
+   "z": [
+    85.95,
+    89.45
+   ],
+   "diameter": 23.5
+  },
+  {
+   "type": "box",
+   "name": "wing_L",
+   "phase": 0,
+   "x": [
+    -52.0,
+    -40.0
+   ],
+   "y": [
+    -22.0,
+    22.0
+   ],
+   "z": [
+    40.0,
+    88.0
+   ]
+  },
+  {
+   "type": "box",
+   "name": "wing_R",
+   "phase": 0,
+   "x": [
+    40.0,
+    52.0
+   ],
+   "y": [
+    -22.0,
+    22.0
+   ],
+   "z": [
+    40.0,
+    88.0
+   ]
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "boundsMm": {
+   "min": [
+    -52.0,
+    -38.0,
+    0.0
+   ],
+   "max": [
+    52.0,
+    38.0,
+    105.05
+   ]
+  },
+  "lengthToleranceMm": 0.05
+ },
+ "solidsMode": "largest",
+ "solidsModeNote": "环槽把 4 个凸台连根切断，几何上确实是 5 个分离实体；旧版 _largest_if_compound 只留最大块才得到 1 个。这些用例的期望值按旧语义标定，故显式声明 solidsMode=largest。"
+}

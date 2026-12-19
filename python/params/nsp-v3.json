@@ -1,0 +1,1980 @@
+{
+  "schemaVersion": "1.0",
+  "name": "nsp-v3",
+  "units": "mm",
+  "note": "NSP-320 v3 第一轮：按截线重建端子台阶/爬电隔墙/螺钉，修正后壁与内薄板，并补负 Y 侧大矩形压筋层；v2 不变。",
+  "primitives": [
+    {
+      "type": "box",
+      "name": "bottom_plate",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        85.5
+      ],
+      "y": [
+        -47.3,
+        47.3
+      ],
+      "z": [
+        0.0,
+        2.0
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "yz",
+      "axis": "x",
+      "range": [
+        -89.5,
+        89.5
+      ],
+      "name": "side_wall_left_folded",
+      "kind": "hard",
+      "section": [
+        [
+          -45.5,
+          0.2
+        ],
+        [
+          -47.5,
+          0.2,
+          -0.4142135624
+        ],
+        [
+          -49.5,
+          2.2
+        ],
+        [
+          -49.5,
+          30.0
+        ],
+        [
+          -47.3,
+          30.0
+        ],
+        [
+          -47.3,
+          2.2
+        ],
+        [
+          -47.3,
+          2.0
+        ],
+        [
+          -45.5,
+          2.0
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "yz",
+      "axis": "x",
+      "range": [
+        -89.5,
+        89.5
+      ],
+      "name": "side_wall_right_folded",
+      "kind": "hard",
+      "section": [
+        [
+          45.5,
+          0.2
+        ],
+        [
+          47.5,
+          0.2,
+          0.4142135624
+        ],
+        [
+          49.5,
+          2.2
+        ],
+        [
+          49.5,
+          30.0
+        ],
+        [
+          47.3,
+          30.0
+        ],
+        [
+          47.3,
+          2.2
+        ],
+        [
+          47.3,
+          2.0
+        ],
+        [
+          45.5,
+          2.0
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "rear_wall",
+      "kind": "hard",
+      "x": [
+        87.5,
+        89.5
+      ],
+      "y": [
+        -47.5,
+        47.5
+      ],
+      "z": [
+        2.2,
+        30.0
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "front_rail_left",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -87.3
+      ],
+      "y": [
+        -49.5,
+        -39.0
+      ],
+      "z": [
+        1.8,
+        25.0
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "front_rail_right",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -87.3
+      ],
+      "y": [
+        39.0,
+        49.5
+      ],
+      "z": [
+        1.8,
+        25.0
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "name": "top_cover",
+      "kind": "hard",
+      "section": [
+        [
+          -73.2,
+          -46.55
+        ],
+        [
+          89.5,
+          -46.55
+        ],
+        [
+          89.5,
+          46.55
+        ],
+        [
+          -73.2,
+          46.55
+        ]
+      ],
+      "z": [
+        29.4,
+        30.0
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "inner_sheet_layer_3p25",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        86.0
+      ],
+      "y": [
+        -46.65,
+        46.65
+      ],
+      "z": [
+        3.0,
+        3.25
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "inner_pcb_layer_6p6",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        85.5
+      ],
+      "y": [
+        -46.0,
+        46.0
+      ],
+      "z": [
+        5.0,
+        6.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_housing_ring",
+      "kind": "hard",
+      "axis": "z",
+      "x": 55.625,
+      "y": 24.75,
+      "z": [
+        18.8,
+        29.5
+      ],
+      "diameter": 40.0,
+      "inner_diameter": 38.0,
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "fan_frame_front",
+      "kind": "hard",
+      "x": [
+        35.625,
+        75.625
+      ],
+      "y": [
+        4.75,
+        5.8
+      ],
+      "z": [
+        18.8,
+        29.5
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "fan_frame_back",
+      "kind": "hard",
+      "x": [
+        35.625,
+        75.625
+      ],
+      "y": [
+        43.7,
+        44.75
+      ],
+      "z": [
+        18.8,
+        29.5
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "fan_frame_left",
+      "kind": "hard",
+      "x": [
+        35.625,
+        36.7
+      ],
+      "y": [
+        4.75,
+        44.75
+      ],
+      "z": [
+        18.8,
+        29.5
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "fan_frame_right",
+      "kind": "hard",
+      "x": [
+        74.55,
+        75.625
+      ],
+      "y": [
+        4.75,
+        44.75
+      ],
+      "z": [
+        18.8,
+        29.5
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_post_1",
+      "kind": "hard",
+      "axis": "z",
+      "x": 39.625,
+      "y": 8.75,
+      "z": [
+        18.8,
+        29.5
+      ],
+      "diameter": 8.0,
+      "inner_diameter": 6.1,
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_post_2",
+      "kind": "hard",
+      "axis": "z",
+      "x": 71.625,
+      "y": 8.75,
+      "z": [
+        18.8,
+        29.5
+      ],
+      "diameter": 8.0,
+      "inner_diameter": 6.1,
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_post_3",
+      "kind": "hard",
+      "axis": "z",
+      "x": 39.625,
+      "y": 40.75,
+      "z": [
+        18.8,
+        29.5
+      ],
+      "diameter": 8.0,
+      "inner_diameter": 6.1,
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_post_4",
+      "kind": "hard",
+      "axis": "z",
+      "x": 71.625,
+      "y": 40.75,
+      "z": [
+        18.8,
+        29.5
+      ],
+      "diameter": 8.0,
+      "inner_diameter": 6.1,
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "range": [
+        21.3,
+        27.8
+      ],
+      "name": "fan_rotor_blade_1",
+      "kind": "hard",
+      "section": [
+        [
+          63.503462,
+          23.360815
+        ],
+        [
+          74.751938,
+          26.42339
+        ],
+        [
+          73.526144,
+          31.265484
+        ],
+        [
+          63.503462,
+          26.139185
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "range": [
+        21.3,
+        27.8
+      ],
+      "name": "fan_rotor_blade_2",
+      "kind": "hard",
+      "section": [
+        [
+          61.62325,
+          30.043487
+        ],
+        [
+          66.242142,
+          40.747384
+        ],
+        [
+          61.692171,
+          42.808016
+        ],
+        [
+          59.451032,
+          31.775773
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "range": [
+        21.3,
+        27.8
+      ],
+      "name": "fan_rotor_blade_3",
+      "kind": "hard",
+      "section": [
+        [
+          55.226233,
+          32.740055
+        ],
+        [
+          49.737421,
+          43.025022
+        ],
+        [
+          45.289494,
+          40.752494
+        ],
+        [
+          52.517522,
+          32.12181
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "range": [
+        21.3,
+        27.8
+      ],
+      "name": "fan_rotor_blade_4",
+      "kind": "hard",
+      "section": [
+        [
+          49.129496,
+          29.419949
+        ],
+        [
+          37.666167,
+          31.541195
+        ],
+        [
+          36.669664,
+          26.646767
+        ],
+        [
+          47.924006,
+          26.916724
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "range": [
+        21.3,
+        27.8
+      ],
+      "name": "fan_rotor_blade_5",
+      "kind": "hard",
+      "section": [
+        [
+          47.924006,
+          22.583276
+        ],
+        [
+          39.118281,
+          14.94346
+        ],
+        [
+          42.323589,
+          11.112737
+        ],
+        [
+          49.129496,
+          20.080051
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "range": [
+        21.3,
+        27.8
+      ],
+      "name": "fan_rotor_blade_6",
+      "kind": "hard",
+      "section": [
+        [
+          52.517522,
+          17.37819
+        ],
+        [
+          53.000291,
+          5.73025
+        ],
+        [
+          57.993748,
+          5.847843
+        ],
+        [
+          55.226233,
+          16.759945
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "range": [
+        21.3,
+        27.8
+      ],
+      "name": "fan_rotor_blade_7",
+      "kind": "hard",
+      "section": [
+        [
+          59.451032,
+          17.724227
+        ],
+        [
+          68.85876,
+          10.839299
+        ],
+        [
+          71.880191,
+          14.816659
+        ],
+        [
+          61.62325,
+          19.456513
+        ]
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_hub_lower",
+      "kind": "hard",
+      "axis": "z",
+      "x": 55.625,
+      "y": 24.75,
+      "z": [
+        20.3,
+        21.4
+      ],
+      "diameter": 16.2,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_hub_cone",
+      "kind": "hard",
+      "axis": "z",
+      "x": 55.625,
+      "y": 24.75,
+      "z": [
+        20.9,
+        28.3
+      ],
+      "diameter": 17.5,
+      "diameter2": 15.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_hub_top",
+      "kind": "hard",
+      "axis": "z",
+      "x": 55.625,
+      "y": 24.75,
+      "z": [
+        28.2,
+        29.4
+      ],
+      "diameter": 15.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "box",
+      "name": "top_front_fold",
+      "kind": "hard",
+      "x": [
+        -73.2,
+        -72.6
+      ],
+      "y": [
+        -46.55,
+        46.55
+      ],
+      "z": [
+        24.0,
+        30.0
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "name": "vent_slot_1",
+      "kind": "hard",
+      "section": [
+        [
+          -48.7,
+          17.0
+        ],
+        [
+          -48.7,
+          34.0,
+          -0.951055
+        ],
+        [
+          -52.7,
+          34.0
+        ],
+        [
+          -52.7,
+          17.0,
+          -0.951055
+        ]
+      ],
+      "z": [
+        29.0,
+        30.2
+      ],
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "name": "vent_slot_2",
+      "kind": "hard",
+      "section": [
+        [
+          -41.7,
+          17.0
+        ],
+        [
+          -41.7,
+          34.0,
+          -0.951055
+        ],
+        [
+          -45.7,
+          34.0
+        ],
+        [
+          -45.7,
+          17.0,
+          -0.951055
+        ]
+      ],
+      "z": [
+        29.0,
+        30.2
+      ],
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "name": "vent_slot_3",
+      "kind": "hard",
+      "section": [
+        [
+          -34.7,
+          17.0
+        ],
+        [
+          -34.7,
+          34.0,
+          -0.951055
+        ],
+        [
+          -38.7,
+          34.0
+        ],
+        [
+          -38.7,
+          17.0,
+          -0.951055
+        ]
+      ],
+      "z": [
+        29.0,
+        30.2
+      ],
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "name": "vent_slot_4",
+      "kind": "hard",
+      "section": [
+        [
+          -27.7,
+          17.0
+        ],
+        [
+          -27.7,
+          34.0,
+          -0.951055
+        ],
+        [
+          -31.7,
+          34.0
+        ],
+        [
+          -31.7,
+          17.0,
+          -0.951055
+        ]
+      ],
+      "z": [
+        29.0,
+        30.2
+      ],
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "name": "vent_slot_5",
+      "kind": "hard",
+      "section": [
+        [
+          -20.7,
+          17.0
+        ],
+        [
+          -20.7,
+          34.0,
+          -0.951055
+        ],
+        [
+          -24.7,
+          34.0
+        ],
+        [
+          -24.7,
+          17.0,
+          -0.951055
+        ]
+      ],
+      "z": [
+        29.0,
+        30.2
+      ],
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "extrude",
+      "plane": "xy",
+      "axis": "z",
+      "name": "vent_slot_center",
+      "kind": "hard",
+      "section": [
+        [
+          0.8,
+          -29.0
+        ],
+        [
+          0.8,
+          -12.0,
+          -0.951055
+        ],
+        [
+          -3.2,
+          -12.0
+        ],
+        [
+          -3.2,
+          -29.0,
+          -0.951055
+        ]
+      ],
+      "z": [
+        29.0,
+        30.2
+      ],
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_opening",
+      "kind": "hard",
+      "x": 55.625,
+      "y": 24.75,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 39.4,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_center_disk",
+      "kind": "hard",
+      "x": 55.625,
+      "y": 24.75,
+      "z": [
+        29.3,
+        30.0
+      ],
+      "diameter": 18.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "box",
+      "name": "fan_spoke_x",
+      "kind": "hard",
+      "x": [
+        34.8,
+        76.4
+      ],
+      "y": [
+        23.65,
+        25.85
+      ],
+      "z": [
+        29.3,
+        30.0
+      ],
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "box",
+      "name": "fan_spoke_y",
+      "kind": "hard",
+      "x": [
+        54.525,
+        56.725
+      ],
+      "y": [
+        4.0,
+        45.5
+      ],
+      "z": [
+        29.3,
+        30.0
+      ],
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_hole_1",
+      "kind": "hard",
+      "x": 39.625,
+      "y": 8.75,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 3.5,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_hole_2",
+      "kind": "hard",
+      "x": 71.625,
+      "y": 8.75,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 3.5,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_hole_3",
+      "kind": "hard",
+      "x": 39.625,
+      "y": 40.75,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 3.5,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_mount_hole_4",
+      "kind": "hard",
+      "x": 71.625,
+      "y": 40.75,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 3.5,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_center_hole_1",
+      "kind": "hard",
+      "x": 52.925,
+      "y": 22.05,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 2.0,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_center_hole_2",
+      "kind": "hard",
+      "x": 58.325,
+      "y": 22.05,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 2.0,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_center_hole_3",
+      "kind": "hard",
+      "x": 52.925,
+      "y": 27.45,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 2.0,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "cylinder",
+      "name": "fan_center_hole_4",
+      "kind": "hard",
+      "x": 58.325,
+      "y": 27.45,
+      "z": [
+        29.0,
+        30.2
+      ],
+      "diameter": 2.0,
+      "operation": "cut",
+      "phase": 4
+    },
+    {
+      "type": "box",
+      "name": "rear_inner_fold_bottom",
+      "kind": "hard",
+      "x": [
+        86.25,
+        87.6
+      ],
+      "y": [
+        -44.5,
+        44.5
+      ],
+      "z": [
+        3.25,
+        3.65
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "rear_inner_fold_top",
+      "kind": "hard",
+      "x": [
+        86.25,
+        87.6
+      ],
+      "y": [
+        -44.5,
+        44.5
+      ],
+      "z": [
+        29.0,
+        29.4
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "rear_inner_sheet",
+      "kind": "hard",
+      "x": [
+        86.25,
+        86.5
+      ],
+      "y": [
+        -44.5,
+        44.5
+      ],
+      "z": [
+        3.5,
+        29.15
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_lower_base_input",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -71.5
+      ],
+      "y": [
+        -45.10512,
+        -13.10512
+      ],
+      "z": [
+        1.5,
+        5.1
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_upper_base_input",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -71.5
+      ],
+      "y": [
+        -45.10512,
+        -13.10512
+      ],
+      "z": [
+        5.0,
+        6.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_back_block_input",
+      "kind": "hard",
+      "x": [
+        -76.3,
+        -71.5
+      ],
+      "y": [
+        -45.10512,
+        -13.10512
+      ],
+      "z": [
+        6.5,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_front_wall_input",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -87.5
+      ],
+      "y": [
+        -45.10512,
+        -13.10512
+      ],
+      "z": [
+        6.5,
+        19.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_lower_base_output",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -71.5
+      ],
+      "y": [
+        1.50894,
+        43.00894
+      ],
+      "z": [
+        1.5,
+        5.1
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_upper_base_output",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -71.5
+      ],
+      "y": [
+        1.50894,
+        43.00894
+      ],
+      "z": [
+        5.0,
+        6.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_back_block_output",
+      "kind": "hard",
+      "x": [
+        -76.3,
+        -71.5
+      ],
+      "y": [
+        1.50894,
+        43.00894
+      ],
+      "z": [
+        6.5,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_front_wall_output",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -87.5
+      ],
+      "y": [
+        1.50894,
+        43.00894
+      ],
+      "z": [
+        6.5,
+        19.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_shelf_in1",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -76.2
+      ],
+      "y": [
+        -42.60512,
+        -34.60512
+      ],
+      "z": [
+        6.5,
+        15.35274
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "prism",
+      "name": "terminal_shelf_hole_in1",
+      "kind": "hole",
+      "x": [
+        -86.9,
+        -78.9
+      ],
+      "y": [
+        -41.80512,
+        -35.40512
+      ],
+      "z": [
+        6.4,
+        15.4
+      ],
+      "radius": 1.0,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "terminal_shelf_in2",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -76.2
+      ],
+      "y": [
+        -33.10512,
+        -25.10512
+      ],
+      "z": [
+        6.5,
+        15.35274
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "prism",
+      "name": "terminal_shelf_hole_in2",
+      "kind": "hole",
+      "x": [
+        -86.9,
+        -78.9
+      ],
+      "y": [
+        -32.30512,
+        -25.90512
+      ],
+      "z": [
+        6.4,
+        15.4
+      ],
+      "radius": 1.0,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "terminal_shelf_in3",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -76.2
+      ],
+      "y": [
+        -23.60512,
+        -15.60512
+      ],
+      "z": [
+        6.5,
+        15.35274
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "prism",
+      "name": "terminal_shelf_hole_in3",
+      "kind": "hole",
+      "x": [
+        -86.9,
+        -78.9
+      ],
+      "y": [
+        -22.80512,
+        -16.40512
+      ],
+      "z": [
+        6.4,
+        15.4
+      ],
+      "radius": 1.0,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "terminal_shelf_out1",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -76.2
+      ],
+      "y": [
+        4.00894,
+        12.00894
+      ],
+      "z": [
+        6.5,
+        15.35274
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "prism",
+      "name": "terminal_shelf_hole_out1",
+      "kind": "hole",
+      "x": [
+        -86.9,
+        -78.9
+      ],
+      "y": [
+        4.808940000000001,
+        11.208940000000002
+      ],
+      "z": [
+        6.4,
+        15.4
+      ],
+      "radius": 1.0,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "terminal_shelf_out2",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -76.2
+      ],
+      "y": [
+        13.50894,
+        21.50894
+      ],
+      "z": [
+        6.5,
+        15.35274
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "prism",
+      "name": "terminal_shelf_hole_out2",
+      "kind": "hole",
+      "x": [
+        -86.9,
+        -78.9
+      ],
+      "y": [
+        14.30894,
+        20.70894
+      ],
+      "z": [
+        6.4,
+        15.4
+      ],
+      "radius": 1.0,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "terminal_shelf_out3",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -76.2
+      ],
+      "y": [
+        23.00894,
+        31.00894
+      ],
+      "z": [
+        6.5,
+        15.35274
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "prism",
+      "name": "terminal_shelf_hole_out3",
+      "kind": "hole",
+      "x": [
+        -86.9,
+        -78.9
+      ],
+      "y": [
+        23.80894,
+        30.20894
+      ],
+      "z": [
+        6.4,
+        15.4
+      ],
+      "radius": 1.0,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "terminal_shelf_out4",
+      "kind": "hard",
+      "x": [
+        -89.5,
+        -76.2
+      ],
+      "y": [
+        32.50894,
+        40.50894
+      ],
+      "z": [
+        6.5,
+        15.35274
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "prism",
+      "name": "terminal_shelf_hole_out4",
+      "kind": "hole",
+      "x": [
+        -86.9,
+        -78.9
+      ],
+      "y": [
+        33.30894,
+        39.708940000000005
+      ],
+      "z": [
+        6.4,
+        15.4
+      ],
+      "radius": 1.0,
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_input_outer_a",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        -45.10512,
+        -42.60512
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_input_inner_a",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        -34.60512,
+        -33.10512
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_input_inner_b",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        -25.10512,
+        -23.60512
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_input_outer_b",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        -15.60512,
+        -13.10512
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_output_outer_a",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        1.50894,
+        4.00894
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_output_inner_a",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        12.00894,
+        13.50894
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_output_inner_b",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        21.50894,
+        23.00894
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_output_inner_c",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        31.00894,
+        32.50894
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "box",
+      "name": "terminal_creepage_output_outer_b",
+      "kind": "hard",
+      "x": [
+        -87.5,
+        -76.2
+      ],
+      "y": [
+        40.50894,
+        43.00894
+      ],
+      "z": [
+        15.0,
+        21.6
+      ],
+      "operation": "add",
+      "phase": 1
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_shaft_in1",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": -38.60512,
+      "z": [
+        5.0,
+        17.4
+      ],
+      "diameter": 3.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_head_in1",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": -38.60512,
+      "z": [
+        17.35274,
+        19.35274
+      ],
+      "diameter": 6.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_shaft_in2",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": -29.10512,
+      "z": [
+        5.0,
+        17.4
+      ],
+      "diameter": 3.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_head_in2",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": -29.10512,
+      "z": [
+        17.35274,
+        19.35274
+      ],
+      "diameter": 6.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_shaft_in3",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": -19.60512,
+      "z": [
+        5.0,
+        17.4
+      ],
+      "diameter": 3.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_head_in3",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": -19.60512,
+      "z": [
+        17.35274,
+        19.35274
+      ],
+      "diameter": 6.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_shaft_out1",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 8.00894,
+      "z": [
+        5.0,
+        17.4
+      ],
+      "diameter": 3.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_head_out1",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 8.00894,
+      "z": [
+        17.35274,
+        19.35274
+      ],
+      "diameter": 6.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_shaft_out2",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 17.50894,
+      "z": [
+        5.0,
+        17.4
+      ],
+      "diameter": 3.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_head_out2",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 17.50894,
+      "z": [
+        17.35274,
+        19.35274
+      ],
+      "diameter": 6.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_shaft_out3",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 27.00894,
+      "z": [
+        5.0,
+        17.4
+      ],
+      "diameter": 3.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_head_out3",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 27.00894,
+      "z": [
+        17.35274,
+        19.35274
+      ],
+      "diameter": 6.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_shaft_out4",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 36.50894,
+      "z": [
+        5.0,
+        17.4
+      ],
+      "diameter": 3.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "cylinder",
+      "name": "screw_head_out4",
+      "kind": "hard",
+      "axis": "z",
+      "x": -82.9,
+      "y": 36.50894,
+      "z": [
+        17.35274,
+        19.35274
+      ],
+      "diameter": 6.0,
+      "operation": "add",
+      "phase": 3
+    },
+    {
+      "type": "box",
+      "name": "side_recess_outer_cut",
+      "kind": "hard",
+      "x": [
+        -12.45858,
+        68.45858
+      ],
+      "y": [
+        -49.6,
+        -48.5
+      ],
+      "z": [
+        11.04142,
+        26.0
+      ],
+      "operation": "cut",
+      "phase": 2
+    },
+    {
+      "type": "box",
+      "name": "side_recess_inner_panel",
+      "kind": "hard",
+      "x": [
+        -12.45858,
+        68.45858
+      ],
+      "y": [
+        -48.5,
+        -46.5
+      ],
+      "z": [
+        11.04142,
+        26.0
+      ],
+      "operation": "add",
+      "phase": 3
+    }
+  ],
+  "expect": {
+    "solids": 1,
+    "boundsMm": {
+      "min": [
+        -89.5,
+        -49.5,
+        0.0
+      ],
+      "max": [
+        89.5,
+        49.5,
+        30.0
+      ]
+    },
+    "lengthToleranceMm": 0.05
+  }
+}

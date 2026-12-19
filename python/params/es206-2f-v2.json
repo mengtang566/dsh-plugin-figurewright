@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "name": "es206-2f-v2",
+  "units": "mm",
+  "note": "v2 改进版：鳍片加密到 8 条/段（间距 5mm），补四角螺丝孔、接地螺孔、显示窗口。外形 100x35x140，端口 x=-50 端面，DIN 卡扣 x=+50 端面（z +28~-20）。",
+  "primitives": [
+    { "type": "box", "name": "body", "kind": "hard",
+      "x": [-50, 50], "y": [-17.5, 17.5], "z": [-70, 70] },
+
+    { "type": "box", "name": "fin_u1", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [25.75, 28.25] },
+    { "type": "box", "name": "fin_u2", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [30.75, 33.25] },
+    { "type": "box", "name": "fin_u3", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [35.75, 38.25] },
+    { "type": "box", "name": "fin_u4", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [40.75, 43.25] },
+    { "type": "box", "name": "fin_u5", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [45.75, 48.25] },
+    { "type": "box", "name": "fin_u6", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [50.75, 53.25] },
+    { "type": "box", "name": "fin_u7", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [55.75, 58.25] },
+    { "type": "box", "name": "fin_u8", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [60.75, 63.25] },
+
+    { "type": "box", "name": "fin_d1", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-28.25, -25.75] },
+    { "type": "box", "name": "fin_d2", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-33.25, -30.75] },
+    { "type": "box", "name": "fin_d3", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-38.25, -35.75] },
+    { "type": "box", "name": "fin_d4", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-43.25, -40.75] },
+    { "type": "box", "name": "fin_d5", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-48.25, -45.75] },
+    { "type": "box", "name": "fin_d6", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-53.25, -50.75] },
+    { "type": "box", "name": "fin_d7", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-58.25, -55.75] },
+    { "type": "box", "name": "fin_d8", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-63.25, -60.75] },
+
+    { "type": "box", "name": "window", "kind": "feature", "operation": "cut",
+      "x": [-33, 33], "y": [-17.5, -15.2], "z": [-22, 22] },
+
+    { "type": "cylinder", "name": "screw_1", "kind": "feature", "operation": "cut",
+      "axis": "y", "x": -40, "y": 60, "z": [-19, -14.5], "diameter": 4 },
+    { "type": "cylinder", "name": "screw_2", "kind": "feature", "operation": "cut",
+      "axis": "y", "x": 40, "y": 60, "z": [-19, -14.5], "diameter": 4 },
+    { "type": "cylinder", "name": "screw_3", "kind": "feature", "operation": "cut",
+      "axis": "y", "x": -40, "y": -60, "z": [-19, -14.5], "diameter": 4 },
+    { "type": "cylinder", "name": "screw_4", "kind": "feature", "operation": "cut",
+      "axis": "y", "x": 40, "y": -60, "z": [-19, -14.5], "diameter": 4 },
+
+    { "type": "cylinder", "name": "gnd_screw", "kind": "feature", "operation": "cut",
+      "axis": "z", "x": 38, "y": 8, "z": [65, 71], "diameter": 4 },
+
+    { "type": "box", "name": "rj45_1", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-62, -50] },
+    { "type": "box", "name": "rj45_2", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-48, -36] },
+    { "type": "box", "name": "rj45_3", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-34, -22] },
+    { "type": "box", "name": "rj45_4", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-20, -8] },
+
+    { "type": "box", "name": "sfp_5", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-10, 10], "z": [22, 38] },
+    { "type": "box", "name": "sfp_6", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-10, 10], "z": [44, 60] },
+
+    { "type": "box", "name": "terminal_slot", "kind": "feature", "operation": "cut", "x": [-20, 20], "y": [-17.5, 17.5], "z": [66, 71] },
+
+    { "type": "box", "name": "din_hook", "kind": "hard",
+      "x": [50, 55], "y": [-16, 16], "z": [20, 28] },
+    { "type": "box", "name": "din_tongue", "kind": "hard",
+      "x": [50, 53], "y": [-11, 11], "z": [-14, 20] },
+    { "type": "box", "name": "din_latch", "kind": "hard",
+      "x": [50, 57], "y": [-16, 16], "z": [-20, -14] }
+  ],
+  "expect": {
+    "boundsMm": { "min": [-50, -17.5, -70], "max": [57, 17.5, 70] },
+    "solidCount": 4,
+    "lengthToleranceMm": 0.005
+  }
+}

@@ -1,0 +1,306 @@
+{
+ "schemaVersion": "1.0",
+ "name": "mev-v3",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "MEV-S-K03e 熔断器纯 spec 版（按 v2 理解：151 为含法兰总长，主体 127）。法兰与主体重叠 1mm 保证融合；螺栓孔用椭圆分布近似。",
+ "primitives": [
+  {
+   "type": "box",
+   "name": "body",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    -63.5,
+    63.5
+   ],
+   "y": [
+    -70.5,
+    70.5
+   ],
+   "z": [
+    -52.5,
+    52.5
+   ]
+  },
+  {
+   "type": "box",
+   "name": "flange_pos",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    62.5,
+    75.5
+   ],
+   "y": [
+    -52.5,
+    52.5
+   ],
+   "z": [
+    -58.75,
+    58.75
+   ]
+  },
+  {
+   "type": "box",
+   "name": "flange_neg",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    -75.5,
+    -62.5
+   ],
+   "y": [
+    -52.5,
+    52.5
+   ],
+   "z": [
+    -58.75,
+    58.75
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "m12_pos_up",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 0.0,
+   "y": 20.0,
+   "z": [
+    62.5,
+    76.5
+   ],
+   "diameter": 12.0
+  },
+  {
+   "type": "cylinder",
+   "name": "m12_pos_dn",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 0.0,
+   "y": -20.0,
+   "z": [
+    62.5,
+    76.5
+   ],
+   "diameter": 12.0
+  },
+  {
+   "type": "cylinder",
+   "name": "m12_neg_up",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 0.0,
+   "y": 20.0,
+   "z": [
+    -76.5,
+    -62.5
+   ],
+   "diameter": 12.0
+  },
+  {
+   "type": "cylinder",
+   "name": "m12_neg_dn",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 0.0,
+   "y": -20.0,
+   "z": [
+    -76.5,
+    -62.5
+   ],
+   "diameter": 12.0
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_p1",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 49.0,
+   "y": 0.0,
+   "z": [
+    61.5,
+    76.5
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_p2",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 34.6,
+   "y": 0.0,
+   "z": [
+    64.0,
+    76.5
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_p3",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 18.2,
+   "y": 0.0,
+   "z": [
+    58.7,
+    76.5
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_p4",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": -18.2,
+   "y": 0.0,
+   "z": [
+    58.7,
+    76.5
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_p5",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": -34.6,
+   "y": 0.0,
+   "z": [
+    64.0,
+    76.5
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_p6",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": -49.0,
+   "y": 0.0,
+   "z": [
+    61.5,
+    76.5
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_n1",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 49.0,
+   "y": 0.0,
+   "z": [
+    -76.5,
+    -61.5
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_n2",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 34.6,
+   "y": 0.0,
+   "z": [
+    -76.5,
+    -64.0
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_n3",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": 18.2,
+   "y": 0.0,
+   "z": [
+    -76.5,
+    -58.7
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_n4",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": -18.2,
+   "y": 0.0,
+   "z": [
+    -76.5,
+    -58.7
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_n5",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": -34.6,
+   "y": 0.0,
+   "z": [
+    -76.5,
+    -64.0
+   ],
+   "diameter": 6.6
+  },
+  {
+   "type": "cylinder",
+   "name": "bolt_n6",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "x",
+   "x": -49.0,
+   "y": 0.0,
+   "z": [
+    -76.5,
+    -61.5
+   ],
+   "diameter": 6.6
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "boundsMm": {
+   "min": [
+    -75.5,
+    -70.5,
+    -58.75
+   ],
+   "max": [
+    75.5,
+    70.5,
+    58.75
+   ]
+  },
+  "lengthToleranceMm": 0.02,
+  "volumeMm3": 2167290.3,
+  "volumeRelativeTolerance": 0.0001,
+  "faces": 54
+ }
+}

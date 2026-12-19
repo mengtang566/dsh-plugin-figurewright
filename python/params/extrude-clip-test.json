@@ -1,0 +1,85 @@
+{
+ "schemaVersion": "1.0",
+ "name": "extrude-clip-test",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "验证 extrude 图元：用 ES206 的 DIN 卡扣 11 点折线截面（XZ 平面）沿 Y 拉伸 28.19。贴面点内嵌 1mm 以便后续与机箱融合。",
+ "primitives": [
+  {
+   "type": "extrude",
+   "name": "din_clip",
+   "kind": "feature",
+   "plane": "xz",
+   "axis": "y",
+   "range": [
+    -14.095,
+    14.095
+   ],
+   "section": [
+    [
+     49.0,
+     22.7
+    ],
+    [
+     56.0,
+     22.7
+    ],
+    [
+     56.0,
+     20.5
+    ],
+    [
+     54.8,
+     20.5
+    ],
+    [
+     54.8,
+     21.5
+    ],
+    [
+     51.2,
+     21.5
+    ],
+    [
+     51.2,
+     -14.0
+    ],
+    [
+     55.6,
+     -14.0
+    ],
+    [
+     56.4,
+     -14.8
+    ],
+    [
+     51.2,
+     -23.5
+    ],
+    [
+     49.0,
+     -23.5
+    ]
+   ]
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "boundsMm": {
+   "min": [
+    49.0,
+    -14.095,
+    -23.5
+   ],
+   "max": [
+    56.4,
+    14.095,
+    22.7
+   ]
+  },
+  "lengthToleranceMm": 0.02,
+  "volumeMm3": 3807.3,
+  "volumeRelativeTolerance": 0.0001,
+  "faces": 13
+ }
+}

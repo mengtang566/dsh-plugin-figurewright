@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "name": "es206-2f",
+  "units": "mm",
+  "note": "工业以太网交换机 ES206-2F：100(W) x 35(D) x 140(H)。外形尺寸来源：MoweStar 安装手册 V1.0 第2页规格表 + 第5页三视图。按图纸：端口在 x=-50 端面（左视图 ES206-2F），DIN 卡扣在 x=+50 端面、高度方向中部（z +28~-20），凸出约 8mm、横向 32mm，对应 35x7.5 顶帽导轨；卡扣尺寸图纸未标注，按标准取值。",
+  "primitives": [
+    { "type": "box", "name": "body", "kind": "hard",
+      "x": [-50, 50], "y": [-17.5, 17.5], "z": [-70, 70] },
+
+    { "type": "box", "name": "fin_u1", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [26.75, 29.25] },
+    { "type": "box", "name": "fin_u2", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [34.75, 37.25] },
+    { "type": "box", "name": "fin_u3", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [42.75, 45.25] },
+    { "type": "box", "name": "fin_u4", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [50.75, 53.25] },
+    { "type": "box", "name": "fin_u5", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [58.75, 61.25] },
+    { "type": "box", "name": "fin_d1", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-29.25, -26.75] },
+    { "type": "box", "name": "fin_d2", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-37.25, -34.75] },
+    { "type": "box", "name": "fin_d3", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-45.25, -42.75] },
+    { "type": "box", "name": "fin_d4", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-53.25, -50.75] },
+    { "type": "box", "name": "fin_d5", "kind": "feature", "operation": "cut", "x": [-47, 47], "y": [-17.5, -13.5], "z": [-61.25, -58.75] },
+
+    { "type": "box", "name": "rj45_1", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-62, -50] },
+    { "type": "box", "name": "rj45_2", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-48, -36] },
+    { "type": "box", "name": "rj45_3", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-34, -22] },
+    { "type": "box", "name": "rj45_4", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-7, 7], "z": [-20, -8] },
+
+    { "type": "box", "name": "sfp_5", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-10, 10], "z": [22, 38] },
+    { "type": "box", "name": "sfp_6", "kind": "port", "operation": "cut", "x": [-52, -45], "y": [-10, 10], "z": [44, 60] },
+
+    { "type": "box", "name": "terminal_slot", "kind": "feature", "operation": "cut", "x": [-20, 20], "y": [-17.5, 17.5], "z": [66, 71] },
+
+    { "type": "box", "name": "din_hook", "kind": "hard",
+      "x": [50, 55], "y": [-16, 16], "z": [20, 28] },
+    { "type": "box", "name": "din_tongue", "kind": "hard",
+      "x": [50, 53], "y": [-11, 11], "z": [-14, 20] },
+    { "type": "box", "name": "din_latch", "kind": "hard",
+      "x": [50, 57], "y": [-16, 16], "z": [-20, -14] }
+  ],
+  "expect": {
+    "boundsMm": { "min": [-50, -17.5, -70], "max": [57, 17.5, 70] },
+    "solidCount": 4,
+    "lengthToleranceMm": 0.005
+  }
+}

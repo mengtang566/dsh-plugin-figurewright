@@ -1,0 +1,114 @@
+{
+ "schemaVersion": "1.0",
+ "name": "j22-271",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "J22-271 面板安装接地开关。图纸：J22-271 24V.png。六角头对边 25 / 高 28.7（extrude 六边形截面）；螺纹段 M22×1 按 Ø22 光柱（不建牙型）；中部圆柱 Ø24.85；端部触点 Ø17.9 凸出 13.7；总长 37.15。轴向按 +Z。材料：不锈钢壳 + PA66 基座。",
+ "primitives": [
+  {
+   "type": "extrude",
+   "name": "hex_head",
+   "kind": "hard",
+   "phase": 0,
+   "plane": "xy",
+   "axis": "z",
+   "range": [
+    0.0,
+    28.7
+   ],
+   "section": [
+    [
+     14.434,
+     0.0
+    ],
+    [
+     7.217,
+     12.5
+    ],
+    [
+     -7.217,
+     12.5
+    ],
+    [
+     -14.434,
+     0.0
+    ],
+    [
+     -7.217,
+     -12.5
+    ],
+    [
+     7.217,
+     -12.5
+    ]
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "thread_m22",
+   "kind": "feature",
+   "phase": 0,
+   "operation": "add",
+   "axis": "z",
+   "x": 0,
+   "y": 0,
+   "z": [
+    28.0,
+    37.15
+   ],
+   "diameter": 22.0
+  },
+  {
+   "type": "cylinder",
+   "name": "body_2485",
+   "kind": "feature",
+   "phase": 0,
+   "operation": "add",
+   "axis": "z",
+   "x": 0,
+   "y": 0,
+   "z": [
+    27.5,
+    29.5
+   ],
+   "diameter": 24.85
+  },
+  {
+   "type": "cylinder",
+   "name": "contact_179",
+   "kind": "feature",
+   "phase": 0,
+   "operation": "add",
+   "axis": "z",
+   "x": 0,
+   "y": 0,
+   "z": [
+    36.5,
+    50.85
+   ],
+   "diameter": 17.9
+  },
+  {
+   "type": "cylinder",
+   "name": "pin_center",
+   "kind": "feature",
+   "phase": 1,
+   "operation": "add",
+   "axis": "z",
+   "x": 0,
+   "y": 0,
+   "z": [
+    50.0,
+    56.9
+   ],
+   "diameter": 6.9
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "lengthToleranceMm": 0.05,
+  "volumeMm3": 22504.4,
+  "volumeRelativeTolerance": 0.0001,
+  "faces": 16
+ }
+}

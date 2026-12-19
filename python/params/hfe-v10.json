@@ -1,0 +1,234 @@
+{
+ "schemaVersion": "1.0",
+ "name": "hfe-v10",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "HFE88P-600 v10：按二维截面网格扫描（train/grid_scan.log）重建。z 5.9..13.9 全板 104x76；z 13.9..87.9 全宽带 104x35(y -15..20) + 中块 80x46(y -20..26)；z 87.9..107.9 两条立柱。这修正了 v9 把'厚主体'误读成'贯通竖板'的错误。",
+ "primitives": [
+  {
+   "type": "prism",
+   "name": "base_plate",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    -52,
+    52
+   ],
+   "y": [
+    -38,
+    38
+   ],
+   "z": [
+    5.9,
+    13.9
+   ],
+   "radius": 4.0
+  },
+  {
+   "type": "box",
+   "name": "full_band",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    -52,
+    52
+   ],
+   "y": [
+    -15,
+    20
+   ],
+   "z": [
+    13.4,
+    87.9
+   ]
+  },
+  {
+   "type": "box",
+   "name": "center_block",
+   "kind": "hard",
+   "phase": 0,
+   "x": [
+    -40,
+    40
+   ],
+   "y": [
+    -20,
+    26
+   ],
+   "z": [
+    13.4,
+    87.9
+   ]
+  },
+  {
+   "type": "box",
+   "name": "post_front",
+   "kind": "feature",
+   "phase": 0,
+   "x": [
+    -15,
+    10
+   ],
+   "y": [
+    -22.0,
+    -13.0
+   ],
+   "z": [
+    84.0,
+    107.9
+   ]
+  },
+  {
+   "type": "box",
+   "name": "post_back",
+   "kind": "feature",
+   "phase": 0,
+   "x": [
+    -15,
+    10
+   ],
+   "y": [
+    19.0,
+    28.0
+   ],
+   "z": [
+    84.0,
+    107.9
+   ]
+  },
+  {
+   "type": "box",
+   "name": "connector",
+   "kind": "feature",
+   "phase": 0,
+   "x": [
+    -11.5,
+    11.5
+   ],
+   "y": [
+    -38,
+    -28
+   ],
+   "z": [
+    13.9,
+    32.0
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_pp",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": 31.5,
+   "z": [
+    4,
+    15
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_pn",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": -25.5,
+   "z": [
+    4,
+    15
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_np",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": 31.5,
+   "z": [
+    4,
+    15
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "mount_nn",
+   "phase": 1,
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": -25.5,
+   "z": [
+    4,
+    15
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_ring_l",
+   "phase": 2,
+   "operation": "cut",
+   "axis": "z",
+   "x": -22.5,
+   "y": 0.0,
+   "z": [
+    85.9,
+    88.4
+   ],
+   "diameter": 28.1
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_ring_r",
+   "phase": 2,
+   "operation": "cut",
+   "axis": "z",
+   "x": 22.5,
+   "y": 0.0,
+   "z": [
+    85.9,
+    88.4
+   ],
+   "diameter": 28.1
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_hub_l",
+   "phase": 3,
+   "operation": "add",
+   "axis": "z",
+   "x": -22.5,
+   "y": 0.0,
+   "z": [
+    85.9,
+    89.4
+   ],
+   "diameter": 23.5
+  },
+  {
+   "type": "cylinder",
+   "name": "pan_hub_r",
+   "phase": 3,
+   "operation": "add",
+   "axis": "z",
+   "x": 22.5,
+   "y": 0.0,
+   "z": [
+    85.9,
+    89.4
+   ],
+   "diameter": 23.5
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "lengthToleranceMm": 0.05
+ }
+}

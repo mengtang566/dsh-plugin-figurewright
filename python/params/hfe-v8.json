@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "name": "hfe-v8",
+  "units": "mm",
+  "merge": "fuse",
+  "note": "HFE88P-600 v8：在 v7 基础上用 phase 补顶部两个线圈凹盘的环形凹槽。phase 0=主体,1=环槽挖,2=中心凸盘填,3=孔。",
+  "primitives": [
+    { "type": "prism", "name": "base", "kind": "hard", "phase": 0,
+      "x": [-52, 52], "y": [-38, 38], "z": [0, 51.1], "radius": 4.0 },
+
+    { "type": "prism", "name": "body", "kind": "hard", "phase": 0,
+      "x": [-36, 36], "y": [-25, 25], "z": [50.0, 87.95], "radius": 8.75 },
+
+    { "type": "box", "name": "baffle", "kind": "feature", "phase": 0,
+      "x": [-1.0, 1.0], "y": [-22, 22], "z": [86.0, 105.05] },
+
+    { "type": "box", "name": "connector", "kind": "feature", "phase": 0,
+      "x": [-11.5, 11.5], "y": [-38, -25], "z": [51.0, 69.0] },
+
+    { "type": "cylinder", "name": "boss_pp", "phase": 0, "operation": "add", "axis": "z",
+      "x": 45.5, "y": 31.5, "z": [50.6, 52.9], "diameter": 12.7 },
+    { "type": "cylinder", "name": "boss_pn", "phase": 0, "operation": "add", "axis": "z",
+      "x": 45.5, "y": -25.5, "z": [50.6, 52.9], "diameter": 12.7 },
+    { "type": "cylinder", "name": "boss_np", "phase": 0, "operation": "add", "axis": "z",
+      "x": -45.5, "y": 31.5, "z": [50.6, 52.9], "diameter": 12.7 },
+    { "type": "cylinder", "name": "boss_nn", "phase": 0, "operation": "add", "axis": "z",
+      "x": -45.5, "y": -25.5, "z": [50.6, 52.9], "diameter": 12.7 },
+
+    { "type": "cylinder", "name": "pan_ring_L", "phase": 1, "operation": "cut", "axis": "z",
+      "x": -22.5, "y": 0, "z": [85.95, 88.45], "diameter": 28.1 },
+    { "type": "cylinder", "name": "pan_ring_R", "phase": 1, "operation": "cut", "axis": "z",
+      "x": 22.5, "y": 0, "z": [85.95, 88.45], "diameter": 28.1 },
+
+    { "type": "cylinder", "name": "pan_hub_L", "phase": 2, "operation": "add", "axis": "z",
+      "x": -22.5, "y": 0, "z": [85.95, 89.45], "diameter": 23.5 },
+    { "type": "cylinder", "name": "pan_hub_R", "phase": 2, "operation": "add", "axis": "z",
+      "x": 22.5, "y": 0, "z": [85.95, 89.45], "diameter": 23.5 },
+
+    { "type": "cylinder", "name": "m8_left", "phase": 3, "operation": "cut", "axis": "z",
+      "x": -22.5, "y": 0, "z": [82.0, 90.0], "diameter": 6.8 },
+    { "type": "cylinder", "name": "m8_right", "phase": 3, "operation": "cut", "axis": "z",
+      "x": 22.5, "y": 0, "z": [82.0, 90.0], "diameter": 6.8 },
+
+    { "type": "cylinder", "name": "mount_x_pos_y_pos", "phase": 3, "operation": "cut", "axis": "z",
+      "x": 45.5, "y": 31.5, "z": [-1, 52], "diameter": 6.5 },
+    { "type": "cylinder", "name": "mount_x_pos_y_neg", "phase": 3, "operation": "cut", "axis": "z",
+      "x": 45.5, "y": -25.5, "z": [-1, 52], "diameter": 6.5 },
+    { "type": "cylinder", "name": "mount_x_neg_y_pos", "phase": 3, "operation": "cut", "axis": "z",
+      "x": -45.5, "y": 31.5, "z": [-1, 52], "diameter": 6.5 },
+    { "type": "cylinder", "name": "mount_x_neg_y_neg", "phase": 3, "operation": "cut", "axis": "z",
+      "x": -45.5, "y": -25.5, "z": [-1, 52], "diameter": 6.5 },
+
+    { "type": "cylinder", "name": "ring_pp", "phase": 3, "operation": "cut", "axis": "z",
+      "x": 45.5, "y": 31.5, "z": [49.0, 51.2], "diameter": 17.6 },
+    { "type": "cylinder", "name": "ring_pn", "phase": 3, "operation": "cut", "axis": "z",
+      "x": 45.5, "y": -25.5, "z": [49.0, 51.2], "diameter": 17.6 },
+    { "type": "cylinder", "name": "ring_np", "phase": 3, "operation": "cut", "axis": "z",
+      "x": -45.5, "y": 31.5, "z": [49.0, 51.2], "diameter": 17.6 },
+    { "type": "cylinder", "name": "ring_nn", "phase": 3, "operation": "cut", "axis": "z",
+      "x": -45.5, "y": -25.5, "z": [49.0, 51.2], "diameter": 17.6 }
+  ],
+  "expect": {
+    "solidCount": 1,
+    "boundsMm": { "min": [-52, -38, 0], "max": [52, 38, 105.05] },
+    "lengthToleranceMm": 0.02
+  }
+}

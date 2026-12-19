@@ -1,0 +1,92 @@
+{
+ "schemaVersion": "1.0",
+ "name": "prism-test",
+ "units": "mm",
+ "merge": "fuse",
+ "note": "验证 prism 图元：带 R4 圆角截面的拉伸体 + 4 个孔 + 1 个凹槽",
+ "primitives": [
+  {
+   "type": "prism",
+   "name": "base",
+   "x": [
+    -52,
+    52
+   ],
+   "y": [
+    -38,
+    38
+   ],
+   "z": [
+    0,
+    51.1
+   ],
+   "radius": 4.0
+  },
+  {
+   "type": "prism",
+   "name": "boss",
+   "x": [
+    -36,
+    36
+   ],
+   "y": [
+    -25,
+    25
+   ],
+   "z": [
+    50.0,
+    88.0
+   ],
+   "radius": 8.75
+  },
+  {
+   "type": "box",
+   "name": "pocket",
+   "operation": "cut",
+   "x": [
+    -20,
+    20
+   ],
+   "y": [
+    -10,
+    10
+   ],
+   "z": [
+    86.0,
+    89.0
+   ]
+  },
+  {
+   "type": "cylinder",
+   "name": "h1",
+   "operation": "cut",
+   "axis": "z",
+   "x": -45.5,
+   "y": 25.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  },
+  {
+   "type": "cylinder",
+   "name": "h2",
+   "operation": "cut",
+   "axis": "z",
+   "x": 45.5,
+   "y": 25.5,
+   "z": [
+    -1,
+    52
+   ],
+   "diameter": 6.5
+  }
+ ],
+ "expect": {
+  "solidCount": 1,
+  "volumeMm3": 528616.1,
+  "volumeRelativeTolerance": 0.0001,
+  "faces": 26
+ }
+}

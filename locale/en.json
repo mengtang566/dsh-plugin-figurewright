@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Figurewright",
+    "description": "Figurewright is a drawing-to-STEP assistant that builds reusable modeling experience. It rebuilds supplier drawings into editable, validated STEP models, measures shape deviations against reference models, and turns engineering corrections, pitfalls, and tested improvements into searchable, reusable modeling rules. Later projects can retrieve those rules instead of repeating known mistakes.\n\nIntended for external-shape and major-structure reconstruction, not manufacturing-grade design certification. Experience stays local with optional synchronization. Start from the Figurewright sidebar or mode selector.",
+    "detail": "docs/DETAIL.en.md",
+    "panel": {
+      "evolution": "Modeling experience and policies"
+    }
+  }
+}
